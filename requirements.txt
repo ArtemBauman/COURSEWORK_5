@@ -1,0 +1,7 @@
+ultralytics
+huggingface_hub
+opencv-python
+matplotlib
+numpy
+pandas
+scipy
